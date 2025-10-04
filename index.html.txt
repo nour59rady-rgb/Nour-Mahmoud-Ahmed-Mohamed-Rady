@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurant Menu</title>
+  <style>
+    body {
+      background-color: #fffaf0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #8e44ad;
+      color: white;
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    h2 {
+      color: #8e44ad;
+      margin-top: 30px;
+    }
+
+    .item {
+      background: white;
+      border: 2px solid #8e44ad;
+      border-radius: 10px;
+      margin: 10px;
+      padding: 10px;
+      width: 250px;
+    }
+
+    .item h3 {
+      margin: 0 0 5px;
+      color: #8e44ad;
+    }
+
+    .price {
+      color: green;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍲 Restaurant Menu</h1>
+  <p>Traditional Egyptian & Oriental Dishes</p>
+</header>
+
+<h2>🍖 Main Dishes</h2>
+<div class="item">
+  <h3>Molokhia with Chicken</h3>
+  <p class="price">55 EGP</p>
+</div>
+<div class="item">
+  <h3>Koshary</h3>
+  <p class="price">35 EGP</p>
+</div>
+<div class="item">
+  <h3>Stuffed Grape Leaves</h3>
+  <p class="price">50 EGP</p>
+</div>
+
+<h2>☕ Drinks</h2>
+<div class="item">
+  <h3>Black Tea</h3>
+  <p class="price">10 EGP</p>
+</div>
+<div class="item">
+  <h3>Turkish Coffee</h3>
+  <p class="price">15 EGP</p>
+</div>
+<div class="item">
+  <h3>Fresh Orange Juice</h3>
+  <p class="price">25 EGP</p>
+</div>
+<div class="item">
+  <h3>Fresh Mango Juice</h3>
+  <p class="price">30 EGP</p>
+</div>
+
+<h2>🍮 Desserts</h2>
+<div class="item">
+  <h3>Basbousa</h3>
+  <p class="price">25 EGP</p>
+</div>
+<div class="item">
+  <h3>Om Ali</h3>
+  <p class="price">35 EGP</p>
+</div>
+
+</body>
+</html>
